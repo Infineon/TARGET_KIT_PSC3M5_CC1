@@ -2,7 +2,8 @@
 
 ## Overview
 
-PSOC™ Control C3M5 Digital Power Control Card - This board has the PSOC™ Control C3M5 device with debugger and 120 pin edge connector.     Equipped with an Arm® Cortex®-M33 based PSOC™ Control microcontroller from Infineon Technologies AG,     the PSOC™ Control C3M5 Digital Power Control Card is designed to use with different power boards to demonstrate the capabilities of     Infineon's PSOC™ Control C3M5 Microcontroller for power stage control applications.     
+
+### PSOC™ Control C3M5 Digital Power Control Card - This board has the PSOC™ Control C3M5 device with debugger and 120 pin edge connector.     Equipped with an Arm® Cortex®-M33 based PSOC™ Control microcontroller from Infineon Technologies AG,     the PSOC™ Control C3M5 Digital Power Control Card is designed to use with different power boards to demonstrate the capabilities of     Infineon's PSOC™ Control C3M5 Microcontroller for power stage control applications.     
 **Note:**
 Programming this kit requires installing 
 [SEGGER J-Link software](https://www.segger.com/downloads/jlink/#J-LinkSoftwareAndDocumentationPack)
@@ -71,12 +72,12 @@ See the [BSP API Reference Manual][api] for the complete list of the provided in
 ## More information
 * [KIT_PSC3M5_CC1 BSP API Reference Manual][api]
 * [KIT_PSC3M5_CC1 Documentation](http://www.infineon.com/KIT_PSC3M5_CC1)
-* [Cypress Semiconductor, an Infineon Technologies Company](http://www.cypress.com)
+* [Infineon Technologies AG](http://www.infineon.com)
 * [Infineon GitHub](https://github.com/infineon)
-* [ModusToolbox™](https://www.cypress.com/products/modustoolbox-software-environment)
+* [ModusToolbox&trade;](https://www.infineon.com/design-resources/development-tools/sdk/modustoolbox-software)
 
 [api]: https://infineon.github.io/TARGET_KIT_PSC3M5_CC1/html/modules.html
 [settings]: https://infineon.github.io/TARGET_KIT_PSC3M5_CC1/html/md_bsp_settings.html
 
 ---
-© Cypress Semiconductor Corporation (an Infineon company) or an affiliate of Cypress Semiconductor Corporation, 2019-2025.
+© Infineon Technologies AG or an affiliate of Infineon Technologies AG, 2019-2026.
